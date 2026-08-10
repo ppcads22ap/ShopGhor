@@ -1,0 +1,6 @@
+{
+  "name": "AmarBazar E-Commerce Bangladesh",
+  "description": "A complete, modern, fully-functional Bangladesh-focused E-Commerce platform with Express backend, admin dashboard, bKash/Nagad/COD checkout, order management, and coupon system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
